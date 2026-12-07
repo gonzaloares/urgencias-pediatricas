@@ -63,7 +63,25 @@ Medidas:
   <span>Duración habitual: <b>7 días</b>.</span>
 </div>
 
-Alternativas según alergia, epidemiología y disponibilidad local.
+### Alternativas si no hay disponibilidad de cefadroxilo
+
+En pacientes sin alergia a betalactámicos y sin sospecha de SARM:
+
+<div class="dose-card">
+  <strong>Cloxacilina VO · alternativa de espectro estrecho</strong>
+  <span><b>50 mg/kg/día</b> repartidos cada 6 h (máx. 4 g/día).</span>
+  <span>Duración: <b>7 días</b>.</span>
+  <span>Administrar en ayunas (1 h antes o 2 h después de las comidas).</span>
+</div>
+
+<div class="dose-card">
+  <strong>Amoxicilina-clavulánico VO · alternativa si la cloxacilina no está disponible o su pauta dificulta la adherencia</strong>
+  <span><b>50 mg/kg/día de amoxicilina</b> repartidos cada 8 h (máx. 875 mg de amoxicilina por dosis).</span>
+  <span>Duración: <b>7 días</b>.</span>
+  <span>Preferir suspensión 100/12,5 mg/ml (proporción 8:1); administrar al inicio de las comidas.</span>
+</div>
+
+La cloxacilina tiene una biodisponibilidad oral menos favorable; amoxicilina-clavulánico tiene un espectro más amplio y debe reservarse como alternativa. Ajustar a alergias, función renal, epidemiología y disponibilidad local. Si sospecha de SARM, consultar el apartado específico.
 
 ### Impétigo ampolloso
 
@@ -196,3 +214,7 @@ En celulitis no purulenta debe mantenerse cobertura adecuada frente a estreptoco
 ## 9. Bibliografía
 
 1. Marín Cruz I, Carrasco Colom J. **Infecciones de piel y partes blandas.** Protocolos de Infectología Pediátrica AEP/SEIP. 2023;2:271-283. [Documento](https://static.aeped.es/protocolos_seip_2023_a4f9699c5e.pdf)
+
+2. Badillo Navarro K, Cobo Vázquez E, Franco Martin I, Saavedra Lozano J. **Infecciones de la piel y partes blandas (I): impétigo, celulitis, absceso.** Guía ABE. Actualización 05/05/2026. [Documento](https://guia-abe.es/temas-clinicos-infecciones-de-la-piel-y-partes-blandas-%28i%29%3A-impetigo-celulitis-absceso-)
+3. Conejo-Fernández AJ, et al. **Documento de consenso SEIP-AEPap-SEPEAP sobre las infecciones cutáneas bacterianas de manejo ambulatorio.** An Pediatr (Barc). 2016;84(2):121.e1-121.e10. [Documento](https://www.analesdepediatria.org/es-download-pdf-S1695403315000399)
+4. Comité de Medicamentos de la AEP. **Amoxicilina-clavulánico.** Pediamécum. [Ficha](https://www.aeped.es/pediamecum/generatepdf/api?n=83675)
